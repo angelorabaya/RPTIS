@@ -1,0 +1,475 @@
+[Root]
+Most Recent Package=Provincial Assessor's RPTIS
+
+
+[Package|Standard Setup Package 1|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\VB Apps\Assessors\Prov_Assessors\Package
+
+[Package|Standard Setup Package 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Standard Setup Package 1|Files Found]
+
+[Package|Standard Setup Package 1|Files Released]
+
+[Package|Standard Setup Package 1|Missing Dependency Information]
+C:\WINDOWS\system32\FM20.DLL=
+
+[Package|Standard Setup Package 1|Out-of-Date Dependency Information]
+
+[Package|Standard Setup Package 1|Files Added]
+
+[Package|Standard Setup Package 1|Files Removed]
+
+[Package|Standard Setup Package 1|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\WINDOWS\system32\FM20.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\WINDOWS\system32\MSHFLXGD.OCX=Yes
+C:\WINDOWS\system32\MSDATLST.OCX=Yes
+C:\WINDOWS\system32\MSMASK32.OCX=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=Yes
+C:\Program Files\vbSkinner Pro 2\vbskpro2.ocx=Yes
+
+[Package|Standard Setup Package 1|Configure Registry Files]
+Applicable=No
+
+[Package|Standard Setup Package 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Standard Setup Package 1|Install Locations]
+C:\VB Apps\Assessors\Prov_Assessors\Prov_Assessors.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\FM20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSHFLXGD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=$(AppPath)
+C:\WINDOWS\system32\vbskpro2.ocx=$(WinSysPath)
+C:\Program Files\vbSkinner Pro 2\vbskpro2.ocx=$(WinSysPath)
+
+[Package|Standard Setup Package 1|Configure Shared Files]
+Applicable=Yes
+C:\VB Apps\Assessors\Prov_Assessors\Prov_Assessors.exe=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=No
+
+[Package|Standard Setup Package 1|Distribution]
+Type=single
+Size=
+Title=Prov_Assessors
+
+[Package|Standard Setup Package 1|Package]
+PackageFolder=C:\VB Apps\Assessors\Prov_Assessors\Package
+ProjectFolder=C:\VB Apps\Assessors\Prov_Assessors
+ServerSideCab=
+File1=C:\VB Apps\Assessors\Prov_Assessors\Package\setup.exe
+File2=C:\VB Apps\Assessors\Prov_Assessors\Package\Setup.Lst
+File3=C:\VB Apps\Assessors\Prov_Assessors\Package\RPTIS.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+[Package|Standard Setup Package 1|IconGroups]
+Group0=Prov_Assessors
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Standard Setup Package 1|Prov_Assessors]
+Icon1=Prov_Assessors.EXE
+Title1=Prov_Assessors
+StartIn1=$(AppPath)
+Key1=Icon1
+
+
+[Package|Dep File 1|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=c:\Packages\AssessorMYSQL
+
+[Package|Dep File 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Dep File 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Dep File 1|Files Found]
+VB6STKIT.DLL=D:\Videos\vb6stkit\VB6STKIT.DLL
+
+[Package|Dep File 1|Files Released]
+EXCEL.EXE=
+
+[Package|Dep File 1|Missing Dependency Information]
+C:\WINDOWS\system32\FM20.DLL=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\WINDOWS\system32\MShflxgd.ocx=
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=
+D:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\WINDOWS\system32\wshom.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.SkinFramework.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.TaskPanel.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.Controls.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.ReportControl.v13.2.1.ocx=
+
+[Package|Dep File 1|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\msmask32.ocx=
+C:\WINDOWS\system32\msdatlst.ocx=
+C:\WINDOWS\system32\msdatgrd.ocx=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\WINDOWS\system32\mscomctl.ocx=
+
+[Package|Dep File 1|Files Added]
+
+[Package|Dep File 1|Files Removed]
+
+[Package|Dep File 1|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\FM20.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\WINDOWS\system32\MSHFLXGD.OCX=Yes
+C:\WINDOWS\system32\MSDATLST.OCX=Yes
+C:\WINDOWS\system32\MSMASK32.OCX=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\MSADODC.OCX=Yes
+C:\WINDOWS\system32\wshom.ocx=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.Controls.v13.2.1.ocx=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.TaskPanel.v13.2.1.ocx=Yes
+C:\WINDOWS\system32\mscomctl.ocx=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.SkinFramework.v13.2.1.ocx=Yes
+F:\Prov_Assessors MySQL\RPTIS.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=Yes
+C:\Program Files\Common Files\System\ado\msado15.dll=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.ReportControl.v13.2.1.ocx=Yes
+
+[Package|Dep File 1|Configure Registry Files]
+Applicable=No
+
+[Package|Dep File 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Dep File 1|Install Locations]
+C:\VB Apps\Assessors\Prov_Assessors\Prov_Assessors.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\FM20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSHFLXGD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=$(AppPath)
+C:\WINDOWS\system32\vbskpro2.ocx=$(WinSysPath)
+C:\Program Files\vbSkinner Pro 2\vbskpro2.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+F:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=$(AppPath)
+H:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+F:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=$(AppPath)
+C:\WINDOWS\system32\wshom.ocx=$(WinSysPath)
+E:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.EXE=$(AppPath)
+F:\Prov_Assessors MySQL\RPTIS.EXE=$(AppPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.Controls.v13.2.1.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.TaskPanel.v13.2.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\mscomctl.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.SkinFramework.v13.2.1.ocx=$(WinSysPath)
+G:\Prov_Assessors MySQL\RPTIS.EXE=$(AppPath)
+D:\Videos\vb6stkit\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Common Files\System\ado\msado15.dll=$(CommonFilesSys)\ADO
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.ReportControl.v13.2.1.ocx=$(WinSysPath)
+
+[Package|Dep File 1|Configure Shared Files]
+Applicable=Yes
+C:\VB Apps\Assessors\Prov_Assessors\Prov_Assessors.exe=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=No
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=No
+F:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=No
+H:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=No
+D:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=No
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+F:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=No
+E:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.EXE=No
+F:\Prov_Assessors MySQL\RPTIS.EXE=No
+G:\Prov_Assessors MySQL\RPTIS.EXE=No
+
+[Package|Dep File 1|Distribution]
+Type=single
+Size=
+Title=Prov_Assessors
+
+[Package|Dep File 1|IconGroups]
+Group0=Prov_Assessors
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Dep File 1|Prov_Assessors]
+Icon1=Prov_Assessors.EXE
+Title1=Prov_Assessors
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Dep File 1|DepFile]
+DepCabFile=RPTIS.CAB
+DepCabRun=RPTIS.INF
+
+[Package|Dep File 1|Package]
+PackageFolder=c:\Packages\AssessorMYSQL
+ProjectFolder=F:\Prov_Assessors MySQL
+ServerSideCab=
+File1=c:\Packages\AssessorMYSQL\RPTIS.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|Provincial Assessor's RPTIS|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=c:\Packages\AssessorMYSQL3
+
+[Package|Provincial Assessor's RPTIS|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Provincial Assessor's RPTIS|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Provincial Assessor's RPTIS|Files Found]
+VB6STKIT.DLL=D:\Videos\vb6stkit\VB6STKIT.DLL
+
+[Package|Provincial Assessor's RPTIS|Files Released]
+EXCEL.EXE=
+
+[Package|Provincial Assessor's RPTIS|Missing Dependency Information]
+C:\WINDOWS\system32\FM20.DLL=
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=
+C:\WINDOWS\system32\MShflxgd.ocx=
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=
+D:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=
+C:\WINDOWS\system32\wshom.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.SkinFramework.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.TaskPanel.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.Controls.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.ReportControl.v13.2.1.ocx=
+C:\WINDOWS\system32\Codejock.ReportControl.v13.2.1.ocx=
+C:\WINDOWS\system32\Codejock.SkinFramework.v13.2.1.ocx=
+C:\WINDOWS\system32\Codejock.TaskPanel.v13.2.1.ocx=
+C:\WINDOWS\system32\Codejock.Controls.v13.2.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.ReportControl.v15.0.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.SkinFramework.v15.0.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.TaskPanel.v15.0.1.ocx=
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.Controls.v15.0.1.ocx=
+C:\Program Files\VCF Editor Software\mscomctl.ocx=
+C:\WINDOWS\system32\Codejock.Controls.v15.0.1.ocx=
+C:\Program Files\Microsoft Office\Office12\EXCEL.EXE=
+
+[Package|Provincial Assessor's RPTIS|Out-of-Date Dependency Information]
+C:\WINDOWS\system32\msmask32.ocx=
+C:\WINDOWS\system32\msdatlst.ocx=
+C:\WINDOWS\system32\msdatgrd.ocx=
+C:\WINDOWS\system32\msstdfmt.dll=
+C:\WINDOWS\system32\mscomctl.ocx=
+
+[Package|Provincial Assessor's RPTIS|Files Added]
+
+[Package|Provincial Assessor's RPTIS|Files Removed]
+c:\windows\system32\mscomctl.ocx=
+
+[Package|Provincial Assessor's RPTIS|Files In Project]
+C:\WINDOWS\system32\msvbvm60.dll=Yes
+C:\WINDOWS\system32\FM20.DLL=Yes
+C:\WINDOWS\system32\MSDATGRD.OCX=Yes
+C:\WINDOWS\system32\MSSTDFMT.DLL=Yes
+C:\WINDOWS\system32\MSHFLXGD.OCX=Yes
+C:\WINDOWS\system32\MSDATLST.OCX=Yes
+C:\WINDOWS\system32\MSMASK32.OCX=Yes
+C:\WINDOWS\system32\MSBIND.DLL=Yes
+C:\WINDOWS\system32\wshom.ocx=Yes
+C:\WINDOWS\system32\VB6STKIT.DLL=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.TaskPanel.v15.0.1.ocx=Yes
+C:\Prov_Assessor MySQL 3\RPTIS.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files\Microsoft Office\Office12\EXCEL.EXE=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.Controls.v15.0.1.ocx=Yes
+C:\WINDOWS\system32\MSCOMCTL.OCX=No
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.SkinFramework.v15.0.1.ocx=Yes
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.ReportControl.v15.0.1.ocx=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+
+[Package|Provincial Assessor's RPTIS|Configure Registry Files]
+Applicable=No
+
+[Package|Provincial Assessor's RPTIS|Configure Remote Servers]
+Applicable=No
+
+[Package|Provincial Assessor's RPTIS|Install Locations]
+C:\VB Apps\Assessors\Prov_Assessors\Prov_Assessors.exe=$(AppPath)
+C:\WINDOWS\system32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\WINDOWS\system32\FM20.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSDATGRD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSSTDFMT.DLL=$(WinSysPath)
+C:\WINDOWS\system32\MSHFLXGD.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSDATLST.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSMASK32.OCX=$(WinSysPath)
+C:\WINDOWS\system32\MSBIND.DLL=$(WinSysPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\WINDOWS\system32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\WINDOWS\system32\MSADODC.OCX=$(WinSysPath)
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=$(AppPath)
+C:\WINDOWS\system32\vbskpro2.ocx=$(WinSysPath)
+C:\Program Files\vbSkinner Pro 2\vbskpro2.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office\EXCEL9.OLB=$(WinSysPath)
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+F:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=$(AppPath)
+H:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEAUT32.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\OLEPRO32.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\ASYCFILT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\STDOLE2.TLB=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+D:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+F:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=$(AppPath)
+C:\WINDOWS\system32\wshom.ocx=$(WinSysPath)
+E:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.EXE=$(AppPath)
+F:\Prov_Assessors MySQL\RPTIS.EXE=$(AppPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.Controls.v13.2.1.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.TaskPanel.v13.2.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\mscomctl.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.SkinFramework.v13.2.1.ocx=$(WinSysPath)
+G:\Prov_Assessors MySQL\RPTIS.EXE=$(AppPath)
+D:\Videos\vb6stkit\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v13.2.1\Bin\Codejock.ReportControl.v13.2.1.ocx=$(WinSysPath)
+C:\Prov_Assessor MySQL 3\RPTIS.EXE=$(AppPath)
+C:\WINDOWS\system32\Codejock.Controls.v13.2.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\Codejock.TaskPanel.v13.2.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\Codejock.SkinFramework.v13.2.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\Codejock.ReportControl.v13.2.1.ocx=$(WinSysPath)
+D:\2-27-2011 prog backup\Prov_Assessor MySQL 3\RPTIS.EXE=$(AppPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.Controls.v15.0.1.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.TaskPanel.v15.0.1.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.SkinFramework.v15.0.1.ocx=$(WinSysPath)
+C:\Program Files\Codejock Software\ActiveX\Xtreme SuitePro ActiveX v15.0.1\Bin\Codejock.ReportControl.v15.0.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\Codejock.Controls.v15.0.1.ocx=$(WinSysPath)
+C:\Program Files\VCF Editor Software\mscomctl.ocx=$(WinSysPath)
+C:\WINDOWS\system32\Codejock.SkinFramework.v15.0.1.ocx=$(WinSysPath)
+C:\WINDOWS\system32\Codejock.ReportControl.v15.0.1.ocx=$(WinSysPath)
+C:\Program Files\Microsoft Office\Office12\EXCEL.EXE=$(AppPath)
+
+[Package|Provincial Assessor's RPTIS|Configure Shared Files]
+Applicable=Yes
+C:\VB Apps\Assessors\Prov_Assessors\Prov_Assessors.exe=No
+C:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=No
+C:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=No
+F:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe=No
+H:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=No
+D:\Program Files\Microsoft Office\OFFICE11\EXCEL.EXE=No
+D:\Program Files\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+F:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.exe=No
+E:\VB Apps\Assessors\Prov_Assessors w OPin 7-27-09\RPTIS.EXE=No
+F:\Prov_Assessors MySQL\RPTIS.EXE=No
+G:\Prov_Assessors MySQL\RPTIS.EXE=No
+C:\Prov_Assessor MySQL 3\RPTIS.EXE=No
+D:\2-27-2011 prog backup\Prov_Assessor MySQL 3\RPTIS.EXE=No
+C:\Program Files\Microsoft Office\Office12\EXCEL.EXE=No
+
+[Package|Provincial Assessor's RPTIS|Distribution]
+Type=single
+Size=
+Title=Prov_Assessors
+
+[Package|Provincial Assessor's RPTIS|IconGroups]
+Group0=Prov_Assessors
+PrivateGroup0=-1
+Parent0=$(Programs)
+
+[Package|Provincial Assessor's RPTIS|Prov_Assessors]
+Icon1=Prov_Assessors.EXE
+Title1=Prov_Assessors
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Provincial Assessor's RPTIS|Package]
+PackageFolder=c:\Packages\AssessorMYSQL3
+ProjectFolder=C:\Prov_Assessor MySQL 3
+ServerSideCab=
+File1=c:\Packages\AssessorMYSQL3\setup.exe
+File2=c:\Packages\AssessorMYSQL3\Setup.Lst
+File3=c:\Packages\AssessorMYSQL3\RPTIS.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

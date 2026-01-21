@@ -1,0 +1,27 @@
+# VB6 Build artifacts
+*.exe
+*.ocx
+*.dll
+*.exp
+*.lib
+
+# VB6 Project files
+*.log
+*.frx
+*.res
+*.obj
+
+# Visual Studio / IDE
+.vs/
+*.suo
+*.VC.db
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build output
+obj/
+bin/
+Debug/
+Release/

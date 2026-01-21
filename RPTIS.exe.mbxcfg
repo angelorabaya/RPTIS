@@ -1,0 +1,14 @@
+
+box.cmdline=
+box.encrypt=1
+box.separate=0
+box.sepfile=
+box.ziplevel=1
+exe.crc=0
+exe.pack=1
+exe.packedfilesvisible=1
+exe.source=C:\VB Apps\Assessors\Prov_Assessors\RPTIS.exe
+exe.target=RPTIS.exe.exe
+key.0=C9E6931CC29190BDA0B68ED8AB214D9E
+key.1=99AA208D9DB3706106CBFD26C7BC4369
+
